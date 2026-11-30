@@ -10,7 +10,7 @@ use <parts/peg.scad>
 
 module assembly() {
   plate();
-  for (x = [-1, 2])
+  for (x = [-1, 1])
     translate([x * peg_spacing / 2, 0, plate_thickness])
       peg();
 }
