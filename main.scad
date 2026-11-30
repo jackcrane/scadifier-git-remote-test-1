@@ -5,7 +5,7 @@ include <cfg.scad>
 use <parts/plate.scad>
 use <parts/peg.scad>
 
-// Hi there!
+// Hi there!d
 // MARK: Assembly
 
 module assembly() {
