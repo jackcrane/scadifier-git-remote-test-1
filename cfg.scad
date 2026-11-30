@@ -7,7 +7,7 @@ corner_radius = 5;
 /* [Pegs] */
 peg_diameter = 9;
 peg_height = 12;
-peg_spacing = 24;
+peg_spacing = 16;
 
 /* [Screws] */
 screw_diameter = 3.4;
