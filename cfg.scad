@@ -5,7 +5,7 @@ plate_thickness = 4;
 corner_radius = 5;
 
 /* [Pegs] */
-peg_diameter = 7;
+peg_diameter = 9;
 peg_height = 12;
 peg_spacing = 24;
 
